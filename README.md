@@ -2,7 +2,11 @@
 
 <div align="center">
 
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z2/giphy.gif" width="28" alt="Olá" />
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+o+Thiago+%F0%9F%91%8B;Desenvolvedor+em+forma%C3%A7%C3%A3o;Rust+%E2%80%A2+PHP+%E2%80%A2+JavaScript+%E2%80%A2+HTML5;Intelig%C3%AAncia+Artificial+%E2%80%A2+Automa%C3%A7%C3%A3o+%E2%80%A2+Agentes+de+IA;Florian%C3%B3polis+%E2%80%A2+Santa+Catarina+%E2%80%A2+Brasil)](https://git.io/typing-svg)
+
+[![Typing SVG — código](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=F778BA&center=true&vCenter=true&width=650&lines=%24+cargo+run+%2F%2F+Rust+%F0%9F%A6%80;%24+php+artisan+serve+%2F%2F+PHP;%24+npm+run+dev+%2F%2F+JavaScript;%24+git+push+origin+main+%F0%9F%9A%80;Hello%2C+World!+%E2%9C%A8)](https://git.io/typing-svg)
 
 👋 Oi, eu sou o Thiago, de Florianópolis, Santa Catarina, Brasil
 👀 Interessado em código · 🌱 Aprendendo código todos os dias · 💞️ Aberto a colaborar em código
@@ -10,13 +14,19 @@
 
 ![Visitas ao perfil](https://komarev.com/ghpvc/?username=Thiagofloripabr&color=0e75b6&style=flat&label=Visitas+ao+perfil)
 
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Codando" />
+
 </div>
 
----
+<br clear="both" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=12&section=header" alt="" />
 
 ## 🛠️ Tecnologias
 
 <div align="center">
+
+[![Typing SVG — tecnologias](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=Rust+%E2%80%94+r%C3%A1pido%2C+seguro+e+moderno;PHP+%E2%80%94+back-end+e+APIs;JavaScript+%E2%80%94+web+interativa;HTML5+%2B+CSS3+%E2%80%94+a+base+de+tudo)](https://git.io/typing-svg)
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -33,6 +43,8 @@
 
 <div align="center">
 
+[![Typing SVG — stack moderna](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=BC8CFF&center=true&vCenter=true&width=650&lines=TypeScript+%2B+Node.js;Python+%E2%80%94+a+linguagem+da+IA;React+%E2%80%94+interfaces+modernas;Docker+%2B+GitHub+Actions+%2B+Vercel)](https://git.io/typing-svg)
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -45,9 +57,13 @@
 
 </div>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=12&section=header" alt="" />
+
 ## 🤖 Inteligência Artificial
 
 <div align="center">
+
+[![Typing SVG — IA](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFD21E&center=true&vCenter=true&width=650&lines=Prompt+engineering+%F0%9F%A7%A0;Agentes+de+IA+%F0%9F%A4%96;RAG+e+busca+sem%C3%A2ntica+%F0%9F%94%97;Automa%C3%A7%C3%A3o+com+IA+%E2%9A%99%EF%B8%8F;Chatbots+e+assistentes+%F0%9F%92%AC)](https://git.io/typing-svg)
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
@@ -122,6 +138,8 @@
 <div align="center">
 
 ### 📫 Vamos conversar?
+
+[![Typing SVG — despedida](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Obrigado+por+visitar+meu+perfil!+%F0%9F%99%8F;Vamos+construir+algo+juntos%3F+%F0%9F%9A%80;Me+chama+no+site+ou+no+GitHub+%F0%9F%91%8B)](https://git.io/typing-svg)
 
 [![Site](https://img.shields.io/badge/Site-thiago.floripa.br-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://thiago.floripa.br)
 [![GitHub](https://img.shields.io/badge/GitHub-Thiagofloripabr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thiagofloripabr)
